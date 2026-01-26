@@ -1,6 +1,6 @@
 ## Welcome to my Github Page! 👋
 
-Coshaman, also known as 집돌이 페렐만 is...  
+Coshaman, also known as ![집돌이 페렐만](https://www.coshaman.com) is...  
 -Frontend Developer  
 -R&D Manager  
 -Marketing Manager  
@@ -14,18 +14,6 @@ Coshaman, also known as 집돌이 페렐만 is...
 -2019 전국 청소년 과학 탐구 대회 과학 컴퓨팅 부문 대상(과학창의재단 이사장상)  
 
 ![My GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=coshaman&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=tokyonight)  
-
-- 🔭 I’m currently working on ...  
-TTuns Project  
-
-- 🌱 I’m currently learning ...  
-NLP, BE, Design  
-
-
-- 👯 I’m looking to collaborate on ...  
-
-Please join my TTuns Project!  
-We're looking for BE, Designer, Swift Developer  
 
 
 # Feel free to contact me!  
