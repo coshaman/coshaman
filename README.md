@@ -1,6 +1,6 @@
 ## Welcome to my Github Page! 👋
 
-Coshaman, also known as ![집돌이 페렐만](https://www.coshaman.com) is...  
+Coshaman, also known as [집돌이 페렐만](https://www.coshaman.com) is...  
 -Frontend Developer  
 -R&D Manager  
 -Marketing Manager  
