@@ -6,7 +6,7 @@ Coshaman, also known as [집돌이 페렐만](https://www.coshaman.com) is...
 -Marketing Manager  
 
 -Now studying in SNU CSE  
--Now in SCSC (Vice President)  
+-Now in SCSC (President)  
 
 -2025 K-HTML Hackathon Winner(Prize 2,000,000 won)  
 -2021 Korea Code Fair Winner(Minister's Award)  
